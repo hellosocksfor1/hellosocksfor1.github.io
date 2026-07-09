@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Pages Video Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">GitHub Pages • no server</p>
+          <h1>Video gallery for your site</h1>
+          <p class="subtitle">
+            Upload videos into a videos folder in your GitHub repository and this page
+            will list them automatically for visitors.
+          </p>
+        </div>
+      </header>
+
+      <section class="status-card">
+        <div class="status-row">
+          <strong id="statusTitle">Loading videos…</strong>
+          <button id="refreshBtn" type="button">Refresh now</button>
+        </div>
+        <p id="statusText">
+          The page checks your repository for new video files each time it loads.
+        </p>
+      </section>
+
+      <main class="content-grid">
+        <section class="player-card">
+          <video id="videoPlayer" controls playsinline preload="metadata"></video>
+          <div class="player-meta">
+            <h2 id="currentTitle">No video selected</h2>
+            <p id="currentInfo">The playlist will appear here once videos are detected.</p>
+          </div>
+        </section>
+
+        <aside class="playlist-card">
+          <div class="playlist-header">
+            <h3>Videos</h3>
+          </div>
+          <ul id="playlist"></ul>
+        </aside>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
